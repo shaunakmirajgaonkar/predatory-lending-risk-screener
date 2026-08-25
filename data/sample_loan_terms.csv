@@ -1,0 +1,21 @@
+loan_id,loan_type,loan_amount,annual_interest_rate,term_months,origination_fee_pct,late_fee,prepayment_penalty,rollover_allowed,estimated_monthly_payment,monthly_income,monthly_debt_payments,hidden_fee_flag,apr_disclosed,payment_frequency,has_collateral,review_date,source_type
+LN-001,Payday Loan,1200,39.9,6,9.5,125,75,Yes,330,2400,650,Yes,Yes,Weekly,No,2026-08-01,Synthetic sample
+LN-002,Personal Loan,5000,18.5,24,3.0,45,0,No,250,5200,900,No,Yes,Monthly,No,2026-08-03,Synthetic sample
+LN-003,Auto Loan,14000,12.9,48,2.5,55,0,No,370,6800,1200,No,Yes,Monthly,Yes,2026-08-05,Synthetic sample
+LN-004,Debt Consolidation,8500,29.5,18,7.0,95,150,Yes,640,4300,1150,Yes,Yes,Biweekly,No,2026-08-06,Synthetic sample
+LN-005,Payday Loan,800,42.0,3,8.5,160,60,Yes,310,2100,700,Yes,No,Weekly,No,2026-08-07,Synthetic sample
+LN-006,Personal Loan,3500,15.0,24,2.0,35,0,No,170,5100,700,No,Yes,Monthly,No,2026-08-08,Synthetic sample
+LN-007,Title Loan,6000,33.0,12,6.0,90,200,Yes,620,3600,1300,Yes,Yes,Biweekly,Yes,2026-08-10,Synthetic sample
+LN-008,Installment Loan,2200,24.5,18,5.5,60,50,No,175,3300,900,No,Yes,Monthly,No,2026-08-11,Synthetic sample
+LN-009,Payday Loan,1500,37.5,6,10.0,140,80,Yes,360,2800,850,Yes,No,Weekly,No,2026-08-12,Synthetic sample
+LN-010,Personal Loan,7000,11.9,36,2.0,35,0,No,230,7600,1250,No,Yes,Monthly,No,2026-08-14,Synthetic sample
+LN-011,Online Installment,4500,27.9,24,6.5,85,100,No,295,4600,1000,Yes,Yes,Biweekly,No,2026-08-16,Synthetic sample
+LN-012,Auto Loan,10000,9.8,60,1.5,40,0,No,210,7900,1100,No,Yes,Monthly,Yes,2026-08-18,Synthetic sample
+LN-013,Cash Advance,900,45.0,4,11.0,180,90,Yes,290,1900,650,Yes,No,Weekly,No,2026-08-19,Synthetic sample
+LN-014,Personal Loan,2500,16.9,18,2.5,40,0,No,165,3900,550,No,Yes,Monthly,No,2026-08-20,Synthetic sample
+LN-015,Debt Consolidation,12000,31.5,24,8.0,110,225,Yes,730,6200,1600,Yes,Yes,Biweekly,No,2026-08-21,Synthetic sample
+LN-016,Installment Loan,1800,21.0,12,4.0,50,30,No,180,3200,700,No,Yes,Monthly,No,2026-08-22,Synthetic sample
+LN-017,Title Loan,4000,35.5,9,7.5,125,250,Yes,690,3500,1200,Yes,Yes,Weekly,Yes,2026-08-23,Synthetic sample
+LN-018,Personal Loan,6000,14.2,36,2.2,35,0,No,205,6900,900,No,Yes,Monthly,No,2026-08-24,Synthetic sample
+LN-019,Payday Loan,1000,40.5,5,9.0,150,80,Yes,300,2300,720,Yes,No,Weekly,No,2026-08-24,Synthetic sample
+LN-020,Credit Builder,1500,10.5,24,1.0,20,0,No,95,2800,400,No,Yes,Monthly,No,2026-08-25,Synthetic sample
